@@ -1,22 +1,30 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "suede",
   "title": "Suede",
   "description": "Soft, brushed leather for Blender and Cycles, in two colours, made with no image textures.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/suede",
-  "tags": [
-    "animal-hide",
-    "leather",
-    "suede",
-    "upholstery",
-    "worn"
-  ],
+  "tags": ["animal-hide", "leather", "suede", "upholstery", "worn"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {
+        "name": "Dark suede",
+        "kind": "material",
+        "file": "Suede.blend",
+        "attributes": ["cavity", "damp", "edge", "grime", "soot", "tone", "wear"]
+      },
+      {
+        "name": "Suede",
+        "kind": "material",
+        "file": "Suede.blend",
+        "attributes": ["cavity", "damp", "edge", "grime", "soot", "tone", "wear"]
+      }
+    ]
   }
 }
